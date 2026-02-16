@@ -31,7 +31,7 @@
 
 main,
 footer {
-    max-width: 1200px;
+    max-width: 1220px;
     margin: 0 auto;
 }
 
@@ -93,6 +93,7 @@ footer {
     margin-top: 24px;
     align-items: center;
     gap: 74px;
+    margin-bottom: 130px;
 }
 
 .feature1-img {
@@ -103,7 +104,7 @@ footer {
 
 .feature1-content {
     max-width: 600px;
-    
+
 }
 
 .f1 {
@@ -130,16 +131,224 @@ footer {
     margin-bottom: 32px;
 }
 
+/* faeture2 */
+.feature2 {
+    gap: 50px;
+    margin-bottom: 130px;
+    align-items: center;
+}
+
+#f2-border {
+    border-left: 5px solid #FF900E;
+    padding: 26px;
+}
+
+.feature2-title {
+    font-weight: 700;
+    font-size: 2.8rem;
+    color: #131313;
+    margin-bottom: auto;
+}
+
+.feature2-des {
+    font-size: 1rem;
+    color: #727272;
+    line-height: 25px;
+}
+
+.feature2-card {
+    width: 480px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px 0;
+    padding: 30px;
+    margin: 20px;
+}
+
+
+#special-btn {
+    height: 200px;
+    width: 342px;
+    margin-top: -100px;
+    margin-left: -30px;
+}
+
+.btn1 {
+    font-weight: 700;
+    font-size: 4rem;
+    color: #FFFFFF;
+}
+
+.btn2 {
+    font-weight: 400;
+    font-size: 1.5rem;
+    color: #FFFFFF;
+}
+
+/* some facts */
+.some-fact {
+    margin-bottom: 180px;
+}
+
+.fact-title {
+    font-weight: 700;
+    font-size: 3rem;
+    color: #131313;
+    margin-bottom: auto;
+}
+
+.fact-des {
+    font-size: 1rem;
+    color: #727272;
+    line-height: 25px;
+    margin-bottom: 100px;
+}
+
+.fact-card {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+}
+
+.card-fact {
+    border: 1px solid #FF900E;
+    border-radius: 8px;
+    width: 240px;
+    height: 240px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 35px;
+    box-sizing: border-box;
+}
+
+.cn {
+    font-weight: 500;
+    font-size: 3rem;
+    color: #424242;
+    margin: 0;
+}
+
+/* Sponspors */
+.sponsor {
+    margin-bottom: 130px;
+}
+
+.sponspor-content {
+    max-width: 542px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.sponspor-content h2 {
+    font-weight: 700;
+    font-size: 3rem;
+    margin-bottom: auto;
+}
+
+.sponspor-content p {
+    font-size: 1rem;
+    color: #727272;
+}
+
+.sponspor-img {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    filter: grayscale(100%);
+}
+
+/* footer */
+.footer-content {
+    background-color: #FFF4E7;
+    /* height: 90px; */
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 216px;
+}
+
+.footer-content p {
+    font-size: 1.25rem;
+    color: #727272;
+}
+
 /* responsive */
 @media screen and (max-width: 576px) {
 
     .navbar,
     .nav-links,
-    .feature1 {
+    .feature1,
+    .feature2 {
         flex-direction: column;
     }
 
     .feature1-img {
         grid-template-columns: 1fr;
+    }
+
+    .feature2 {
+        gap: 30px;
+    }
+
+    .feature2-img img {
+        width: 100%;
+    }
+
+    #special-btn {
+        margin-top: 20px;
+        margin-left: 13px;
+    }
+
+    .feature2-card {
+        width: 100%;
+        margin: 15px 0;
+        box-sizing: border-box;
+    }
+
+    .fact-card {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .sponspor-img {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        justify-items: center;
+    }
+}
+
+/* medium size device */
+@media screen and (min-width: 576px) and (max-width: 992px) {
+
+    /* Feature Section */
+    .feature1,
+    .feature2 {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .feature2-card {
+        width: 100%;
+        margin: 15px 0;
+        box-sizing: border-box;
+    }
+
+
+    /* Fact Section */
+    .fact-card {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    /* Sponsor Section */
+    .sponspor-img {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        justify-items: center;
+    }
+
+    /* Special Button */
+    #special-btn {
+        margin-top: 20px;
+        margin-left: 200px;
     }
 }
